@@ -1,0 +1,4 @@
+record_id,name,amount,currency,event_date
+1,Alice,10.50,USD,2024-01-02
+2,Bob,0,EUR,2024-02-15
+3,Carla,99.99,USD,2024-03-20

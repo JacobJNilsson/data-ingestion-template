@@ -1,0 +1,24 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "ExampleRecordV1",
+  "description": "Example importer schema (v1)",
+  "type": "object",
+  "required": [
+    "record_id",
+    "name",
+    "normalized_name",
+    "amount",
+    "amount_cents",
+    "currency",
+    "event_date"
+  ],
+  "properties": {
+    "record_id": { "type": "integer", "minimum": 1 },
+    "name": { "type": "string", "minLength": 1 },
+    "normalized_name": { "type": "string", "minLength": 1 },
+    "amount": { "type": "number", "minimum": 0 },
+    "amount_cents": { "type": "integer", "minimum": 0 },
+    "currency": { "type": "string", "minLength": 3, "maxLength": 3 },
+    "event_date": { "type": "string", "format": "date" }
+  }
+}

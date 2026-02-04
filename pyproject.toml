@@ -1,0 +1,25 @@
+[project]
+name = "data-ingestion-template"
+version = "0.1.0"
+description = "Canonical, explicit, schema-first template for data file ingestion."
+requires-python = ">=3.10"
+readme = "README.md"
+license = { text = "MIT" }
+authors = [
+  { name = "Template" }
+]
+dependencies = [
+  "pydantic>=2.6",
+]
+
+[project.optional-dependencies]
+dev = [
+  "pytest>=8.0",
+]
+
+[project.scripts]
+ingest = "ingestion.runner:main"
+
+[tool.pytest.ini_options]
+addopts = "-q"
+testpaths = ["tests"]
